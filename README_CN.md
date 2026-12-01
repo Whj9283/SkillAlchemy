@@ -23,7 +23,7 @@ SkillAlchemy 是一个**开放世界 Agent Skill 创建系统**。它从简短�
 ## 🔥 最新动态
 
 * **2026-12** — 🎉 SkillAlchemy 已被 **AAAI 2027** 接收！
-* **2026-08-24** — 我们的论文 **[SkillAlchemy: Open-World Agent Skill Creation](https://arxiv.org/abs/2608.23417)** 已上线 arXiv。
+* **2026-08** — 我们的论文 **[SkillAlchemy: Open-World Agent Skill Creation](https://arxiv.org/abs/2608.23417)** 已上线 arXiv。
 
 ## 概览
 

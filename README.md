@@ -25,7 +25,7 @@ It discovers omitted requirements, identifies executable procedures from heterog
 ## 🔥 News
 
 * **2026-12** — 🎉 SkillAlchemy has been accepted to **AAAI 2027**!
-* **2026-08-24** — Our paper, **[SkillAlchemy: Open-World Agent Skill Creation](https://arxiv.org/abs/2608.23417)**, is now available on arXiv.
+* **2026-08** — Our paper, **[SkillAlchemy: Open-World Agent Skill Creation](https://arxiv.org/abs/2608.23417)**, is now available on arXiv.
 
 ## Overview
 
