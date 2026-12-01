@@ -24,6 +24,7 @@ SkillAlchemy は、不完全なスキル要件とオープンワールドの情�
 
 ## 🔥 最新情報
 
+* **2026-12** — 🎉 SkillAlchemy が **AAAI 2027** に採択されました！
 * **2026-08-24** — 論文 **[SkillAlchemy: Open-World Agent Skill Creation](https://arxiv.org/abs/2608.23417)** を arXiv で公開しました。
 
 ## 概要
